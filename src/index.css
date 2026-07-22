@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: 'Newsreader', Georgia, Cambria, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+}
+
+.font-serif-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-sans-editorial {
+  font-family: var(--font-sans);
+}
+
+.font-mono-editorial {
+  font-family: var(--font-mono);
+}
+
+/* Warm Organic / Cultural paper texture backdrop */
+.paper-texture {
+  background-image: radial-gradient(#1A1A1A 0.35px, transparent 0.35px);
+  background-size: 28px 28px;
+}
+
+/* Fine hairline rules matching 0.5px or 1px hairline opacity */
+.border-hairline {
+  border-color: rgba(26, 26, 26, 0.15);
+}
+
+.border-hairline-dark {
+  border-color: rgba(253, 251, 247, 0.15);
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(198, 107, 74, 0.35);
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(198, 107, 74, 0.7);
+}
+
+/* Print / Media reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

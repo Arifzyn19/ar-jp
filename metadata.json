@@ -1,0 +1,6 @@
+{
+  "name": "Arifzyn — Editorial Studio & Portfolio",
+  "description": "An award-winning editorial publication and studio portfolio for Arifzyn, inspired by Kinfolk, Wallpaper*, MUJI, Aesop, and Japanese spatial aesthetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
